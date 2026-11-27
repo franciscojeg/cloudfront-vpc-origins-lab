@@ -1,8 +1,7 @@
 # CloudFront VPC Origins: una app sin una sola IP pública
 
 Lab de AWS que sirve una aplicación alojada en subnets privadas (EC2 detrás de un ALB interno, sin NAT ni IPs públicas) exclusivamente a través de Amazon CloudFront usando VPC origins. Desde internet, el ALB no es alcanzable.
-
-📝 Artículo paso a paso en dev.to: [CloudFront VPC Origins: publiqué una app sin una sola IP pública](<LINK_ARTICULO>)
+📝 Artículo paso a paso en dev.to: [CloudFront VPC Origins: publiqué una app sin una sola IP pública](https://dev.to/franciscojeg78/cloudfront-vpc-origins-publique-una-app-sin-una-sola-ip-publica-1lhc)
 
 ![Arquitectura del lab](diagram/arquitectura-vpc-origins.png)
 
